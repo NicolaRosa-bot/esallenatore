@@ -1,0 +1,14 @@
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\bin\Debug\net10.0\esaddestramento.exe
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\bin\Debug\net10.0\esaddestramento.deps.json
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\bin\Debug\net10.0\esaddestramento.runtimeconfig.json
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\bin\Debug\net10.0\esaddestramento.dll
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\bin\Debug\net10.0\esaddestramento.pdb
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\obj\Debug\net10.0\esaddestramento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\obj\Debug\net10.0\esaddestramento.AssemblyInfoInputs.cache
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\obj\Debug\net10.0\esaddestramento.AssemblyInfo.cs
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\obj\Debug\net10.0\esaddestramento.csproj.CoreCompileInputs.cache
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\obj\Debug\net10.0\esaddestramento.dll
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\obj\Debug\net10.0\refint\esaddestramento.dll
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\obj\Debug\net10.0\esaddestramento.pdb
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\obj\Debug\net10.0\esaddestramento.genruntimeconfig.cache
+C:\Users\Nicola\Desktop\esaddestramento\esaddestramento\obj\Debug\net10.0\ref\esaddestramento.dll
